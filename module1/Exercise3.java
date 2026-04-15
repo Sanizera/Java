@@ -1,3 +1,6 @@
+//Faça um programa que leia quatro números reais, 
+// e retorne o valor da média aritimética 
+
 package module1;
 import java.util.Scanner;
 

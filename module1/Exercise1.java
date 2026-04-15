@@ -1,3 +1,5 @@
+//Faça um programa que leia três números reais, a,b e x e retorne o valor de y
+//segundo a equação y=ax+b
 package module1;
 
 import java.util.Scanner;
