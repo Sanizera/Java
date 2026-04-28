@@ -1,4 +1,4 @@
-package conditions;
+package Increments;
 
 public class Increments2 {
     public static void main(String[] args) {
